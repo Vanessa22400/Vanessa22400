@@ -73,7 +73,7 @@ Time series analysis to understand long-term rental price trends and support hou
 
 ## Tools & Technologies
 
-- Python (Pandas, NumPy, Scikit-learn), SQL, BigQuery
+- Python (Pandas, NumPy, Scikit-learn), SQL, BigQuery, MLflow
 - Machine Learning: regression, classification, clustering, gradient boosting (XGBoost, LightGBM, CatBoost), feature engineering, model evaluation
 - Statistical Analysis, EDA, Experiment Design, Causal Inference, Business Analytics
 - Plotly, Matplotlib, Power BI, Streamlit
