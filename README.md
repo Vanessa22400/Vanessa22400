@@ -50,9 +50,10 @@ Healthcare analytics project focused on high-cost claim prediction and risk-orie
 
 ### Preventive Health Analytics + AI Assistant
 Analysis of healthcare cost drivers to support prevention strategies using statistical methods and machine learning
-- SQL analysis, clustering and risk segmentation identified high-risk healthcare profiles
-- Causal inference (Propensity Score Matching) and A/B testing to evaluate prevention interventions
-- Developed a RAG-based assistant integrating analytical insights with external health information  
+- SQL Analysis & Risk Segmentation: applied SQL, K-Means clustering and risk scoring to identify high-risk healthcare profiles.
+- Causal Inference & Experimentation: used Propensity Score Matching (PSM) to investigate smoking-related cost differences and outlined an A/B testing framework for prevention programs.
+- Predictive Modeling: Random Forest achieved R² = 0.86 and MAE = $2,560, outperforming Linear Regression (R² = 0.78).
+- AI Assistant (RAG): developed a prototype combining analytical insights with external health knowledge to support prevention-oriented questions.  
 [View Project + AI Assistant](https://github.com/Vanessa22400/Preventive_Health_Analytics)
 
 ### Education Intervention in Brazil + Interactive Dashboard
