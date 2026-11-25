@@ -37,9 +37,9 @@ End-to-end marketing measurement project simulating Google Ads campaign evaluati
 
 Three-stage Data Science project investigating railway delay patterns, predictive modeling, model explainability and model reliability over time using **24K+ historical railway records**.
 
-- **Stage 1 — Data Analytics & Predictive Modeling:** applied EDA, hypothesis testing, geospatial analysis and Random Forest models for critical delay prediction (**82% accuracy**).
-- **Stage 2 — Advanced ML & Explainability:** compared XGBoost, LightGBM and CatBoost, achieving a **MAE of 2.30 minutes**, and applied SHAP to interpret model predictions.
-- **Stage 3 — MLOps & Model Monitoring:** developed a reusable offline monitoring pipeline using **Evidently AI**, covering temporal validation, data drift, target and prediction drift, performance monitoring and rule-based alerts.
+- **Stage 1: Data Analytics & Predictive Modeling:** applied EDA, hypothesis testing, geospatial analysis and Random Forest models for critical delay prediction (**82% accuracy**).
+- **Stage 2: Advanced ML & Explainability:** compared XGBoost, LightGBM and CatBoost, achieving a **MAE of 2.30 minutes**, and applied SHAP to interpret model predictions.
+- **Stage 3: MLOps & Model Monitoring:** developed a reusable offline monitoring pipeline using **Evidently AI**, covering temporal validation, data drift, target and prediction drift, performance monitoring and rule-based alerts.
 - **Model Generalization:** applied segment-level evaluation to identify performance weaknesses associated with previously unseen categories.
 
 [Stage 1 — Analytics](https://github.com/Vanessa22400/Railway_Delay-Analysis_DB) | [Stage 2 — Explainability](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability) | [Stage 3 — Model Monitoring](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability/tree/main/model_monitoring)
