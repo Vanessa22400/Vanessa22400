@@ -2,7 +2,9 @@
 
 Data Scientist | Data Analyst | Business Analytics & Optimization | Python • SQL • Machine Learning
 
-Data Scientist with a background in Production Engineering, focused on transforming complex data into actionable insights through analytics, statistical analysis, machine learning and interactive data applications to support measurement and data-driven decision-making.  
+Data Scientist with a background in Production Engineering, focused on transforming complex data into actionable insights through statistical analysis, machine learning, optimization and applied AI.
+
+My projects span predictive modeling, model explainability, MLOps, forecasting, experimentation and interactive data applications, combining technical analysis with business decision-making.
 
 LinkedIn: https://www.linkedin.com/in/vanessadonato/ 
 
@@ -31,14 +33,16 @@ End-to-end marketing measurement project simulating Google Ads campaign evaluati
 
 [View Project](https://github.com/Vanessa22400/Marketing_Measurement_Incrementality_Analysis/tree/main)
 
+### Railway Delay Analysis & Predictive Modeling | Explainability & MLOps - Tübingen, Germany
 
-### Railway Delay Analysis & Predictive Modeling + Explainability - Tübingen, Germany
-Two-stage analytics and machine learning project analyzing delays and predicting operational disruption patterns in the German railway network (Deutsche Bahn).  
-- 24k+ records analyzed (12 months of operations)
-- **Stage 1**: applied EDA, hypothesis testing, Random Forest regression and classification models for critical delay prediction (**82% accuracy**)
-- **Stage 2**: compared gradient boosting models (XGBoost, LightGBM, CatBoost) and feature engineering strategies, achieving **MAE of 2.30 minutes**
-- SHAP explainability analysis identified the most relevant operational variables affecting railway delays  
-[Stage 1 Project](https://github.com/Vanessa22400/Railway_Delay-Analysis_DB) | [Stage 2 Project](https://github.com/Vanessa22400/Railway_Delay_Advanced_Analysis_DB)
+Three-stage Data Science project investigating railway delay patterns, predictive modeling, model explainability and model reliability over time using **24K+ historical railway records**.
+
+- **Stage 1 — Data Analytics & Predictive Modeling:** applied EDA, hypothesis testing, geospatial analysis and Random Forest models for critical delay prediction (**82% accuracy**).
+- **Stage 2 — Advanced ML & Explainability:** compared XGBoost, LightGBM and CatBoost, achieving a **MAE of 2.30 minutes**, and applied SHAP to interpret model predictions.
+- **Stage 3 — MLOps & Model Monitoring:** developed a reusable offline monitoring pipeline using **Evidently AI**, covering temporal validation, data drift, target and prediction drift, performance monitoring and rule-based alerts.
+- **Model Generalization:** applied segment-level evaluation to identify performance weaknesses associated with previously unseen categories.
+
+[Stage 1 — Analytics](https://github.com/Vanessa22400/Railway_Delay-Analysis_DB) | [Stage 2 — Explainability](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability) | [Stage 3 — Model Monitoring](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability/tree/main/model_monitoring)
 
 ### Insurance Claim Risk Analytics + Interactive Simulator
 Healthcare analytics project focused on high-cost claim prediction and risk-oriented decision support.
@@ -74,11 +78,15 @@ Time series analysis to understand long-term rental price trends and support hou
 
 ## Tools & Technologies
 
-- Python (Pandas, NumPy, Scikit-learn), SQL, BigQuery, MLflow
-- Machine Learning: regression, classification, clustering, gradient boosting (XGBoost, LightGBM, CatBoost), feature engineering, model evaluation
-- Statistical Analysis, EDA, Experiment Design, Causal Inference, Business Analytics
-- Plotly, Matplotlib, Power BI, Streamlit
-- Git, GitHub, Excel
+- **Programming & Data Analysis:** Python, SQL, Pandas, NumPy, SciPy, Statsmodels
+- **Machine Learning:** Scikit-learn, Random Forest, XGBoost, LightGBM, CatBoost, regression, classification, clustering, feature engineering, model evaluation, SHAP
+- **MLOps & Model Monitoring:** MLflow, Evidently AI, experiment tracking, ML pipelines, temporal validation, data drift detection, prediction drift, model performance monitoring
+- **Data Engineering & Integration:** BigQuery, dbt, PySpark, ETL/ELT, data pipelines, FastAPI, REST APIs
+- **Applied AI & LLM Evaluation:** Retrieval-Augmented Generation (RAG), structured LLM response evaluation, scoring rubrics, human feedback
+- **Forecasting & Operations Research:** time series analysis, ARIMA, demand forecasting, walk-forward validation, linear and mixed-integer programming (PuLP), Monte Carlo simulation
+- **Statistics & Business Analytics:** EDA, hypothesis testing, A/B testing, causal inference, Propensity Score Matching, Marketing Mix Modeling (MMM), incrementality analysis, RFM segmentation
+- **Data Visualization & Applications:** Plotly, Matplotlib, Seaborn, GeoPandas, Folium, Power BI, Streamlit
+- **Development & Productivity:** Git, GitHub, Google Colab, Jupyter, VS Code, Advanced Excel (VBA)
 
 
  ## Languages
