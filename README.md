@@ -42,7 +42,7 @@ Three-stage Data Science project investigating railway delay patterns, predictiv
 - **Stage 3: MLOps & Model Monitoring:** developed a reusable offline monitoring pipeline using **Evidently AI**, covering temporal validation, data drift, target and prediction drift, performance monitoring and rule-based alerts.
 - **Model Generalization:** applied segment-level evaluation to identify performance weaknesses associated with previously unseen categories.
 
-[Stage 1 — Analytics](https://github.com/Vanessa22400/Railway_Delay-Analysis_DB) | [Stage 2 — Explainability](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability) | [Stage 3 — Model Monitoring](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability/tree/main/model_monitoring)
+[Stage 1: Analytics](https://github.com/Vanessa22400/Railway_Delay-Analysis_DB) | [Stage 2: Explainability](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability) | [Stage 3: Model Monitoring](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability/tree/main/model_monitoring)
 
 ### Insurance Claim Risk Analytics + Interactive Simulator
 Healthcare analytics project focused on high-cost claim prediction and risk-oriented decision support.
