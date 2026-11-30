@@ -23,7 +23,7 @@ End-to-end retail analytics project combining demand forecasting, operations res
 - **Monte Carlo Simulation:** evaluated demand uncertainty across 1,000 scenarios, identifying stock shortages in **91.3% of simulated scenarios**.
 - **Business & LLM Analytics:** applied RFM segmentation, profitability analysis and structured LLM response evaluation comparing ChatGPT and Claude using scoring rubrics and human feedback.
 
-[View Project](https://github.com/Vanessa22400/Supply_Chain_Analytics)
+[Analytics Project](https://github.com/Vanessa22400/Supply_Chain_Analytics) | [AI Decision Support Agent](https://github.com/Vanessa22400/Supply_Chain_Analytics/blob/main/notebooks/supply_chain_ai_agent.ipynb)
 
 
 ### Marketing Measurement & Incrementality Analysis | DACH Region
