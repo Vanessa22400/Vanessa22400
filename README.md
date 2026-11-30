@@ -1,10 +1,10 @@
 # Vanessa Donato
 
-Data Scientist | Data Analyst | Business Analytics & Optimization | Python • SQL • Machine Learning
+Data Scientist | Data Analyst | Business Analytics & Optimization | Python • SQL • Machine Learning • Agentic AI
 
 Data Scientist with a background in Production Engineering, focused on transforming complex data into actionable insights through statistical analysis, machine learning, optimization and applied AI.
 
-My projects span predictive modeling, model explainability, MLOps, forecasting, experimentation and interactive data applications, combining technical analysis with business decision-making.
+My projects span predictive modeling, model explainability, MLOps, model monitoring, forecasting, experimentation, AI agents and interactive data applications, combining technical expertise with business decision-making.
 
 LinkedIn: https://www.linkedin.com/in/vanessadonato/ 
 
@@ -12,16 +12,19 @@ LinkedIn: https://www.linkedin.com/in/vanessadonato/
 
 ## Projects
 
-### Supply Chain Analytics | Forecasting, Optimization & Operations Research
+### Supply Chain Analytics | Forecasting, Optimization & Agentic AI
 
-End-to-end retail analytics project combining demand forecasting, mathematical optimization, risk simulation and business decision support across **180K+ transactional records**.
+End-to-end retail analytics project combining demand forecasting, operations research, risk simulation and AI-powered decision support across **180K+ transactional records**.
 
-- **Demand Forecasting & MLflow:** compared forecasting methods using 20-week walk-forward validation, achieving **7.4% WAPE** with product-level model selection and experiment tracking.
+- **Agentic AI & Tool Calling:** developed an AI agent using **LangChain, LangGraph and Gemini API**, integrating four analytical tools and enabling dynamic what-if analysis through natural language.
+- **Agent Evaluation & LLM Observability:** achieved a **100% pass rate across five test cases** for tool selection, parameter accuracy and execution handling. Integrated **LangSmith** for execution tracing and latency analysis.
+- **Demand Forecasting & MLflow:** compared forecasting methods using 20-week walk-forward validation, achieving **7.4% WAPE** against a 9.9% Naive benchmark, with product-level model selection and experiment tracking.
 - **Linear Programming (PuLP):** optimized simulated stock transfers and purchases, identifying **50.2% potential replenishment cost savings** ($3,285) and developing a reusable **Optimization POC**.
 - **Monte Carlo Simulation:** evaluated demand uncertainty across 1,000 scenarios, identifying stock shortages in **91.3% of simulated scenarios**.
-- **Business & AI Analytics:** applied RFM segmentation, profitability analysis and **LLM Response Evaluation** with structured human feedback to support decision-making.
+- **Business & LLM Analytics:** applied RFM segmentation, profitability analysis and structured LLM response evaluation comparing ChatGPT and Claude using scoring rubrics and human feedback.
 
-[View Project](https://github.com/Vanessa22400/supply-chain-analytics)
+[View Project](https://github.com/Vanessa22400/Supply_Chain_Analytics)
+
 
 ### Marketing Measurement & Incrementality Analysis | DACH Region
 
@@ -46,7 +49,7 @@ Three-stage Data Science project investigating railway delay patterns, predictiv
 
 ### Insurance Claim Risk Analytics + Interactive Simulator
 Healthcare analytics project focused on high-cost claim prediction and risk-oriented decision support.
-- Smoking increased healthcare costs by  **$23,500** annually (**~4x higher**), driving high-cost claims
+- Smoking was associated with **$23,500 higher annual healthcare costs (~4x higher)**.
 - Random Forest classification achieved ~**0.96 precision** in identifying high-risk claims
 - Threshold tuning and risk segmentation to improve decision-making 
 - Developed an interactive Streamlit simulator for prevention-oriented analytical insights  
@@ -80,10 +83,11 @@ Time series analysis to understand long-term rental price trends and support hou
 
 - **Programming & Data Analysis:** Python, SQL, Pandas, NumPy, SciPy, Statsmodels
 - **Machine Learning:** Scikit-learn, Random Forest, XGBoost, LightGBM, CatBoost, regression, classification, clustering, feature engineering, model evaluation, SHAP
-- **MLOps & Model Monitoring:** MLflow, Evidently AI, experiment tracking, ML pipelines, temporal validation, data drift detection, prediction drift, model performance monitoring
+- **Generative AI & Agentic AI:** LangChain, LangGraph, Gemini API, AI agents, agent orchestration, tool calling, prompt engineering, Retrieval-Augmented Generation (RAG)
+- **LLM Evaluation & Observability:** LangSmith, agent evaluation, automated tool evaluation, execution tracing, latency analysis, groundedness assessment, structured LLM response evaluation, scoring rubrics, human feedback
+- **MLOps & Model Monitoring:** MLflow, Evidently AI, experiment tracking, ML pipelines, temporal validation, data drift detection, target drift, prediction drift, model performance monitoring, rule-based alerts
 - **Data Engineering & Integration:** BigQuery, dbt, PySpark, ETL/ELT, data pipelines, FastAPI, REST APIs
-- **Applied AI & LLM Evaluation:** Retrieval-Augmented Generation (RAG), structured LLM response evaluation, scoring rubrics, human feedback
-- **Forecasting & Operations Research:** time series analysis, ARIMA, demand forecasting, walk-forward validation, linear and mixed-integer programming (PuLP), Monte Carlo simulation
+- **Forecasting & Operations Research:** time series analysis, ARIMA, demand forecasting, walk-forward validation, linear and mixed-integer programming (PuLP), Monte Carlo simulation, dynamic what-if analysis
 - **Statistics & Business Analytics:** EDA, hypothesis testing, A/B testing, causal inference, Propensity Score Matching, Marketing Mix Modeling (MMM), incrementality analysis, RFM segmentation
 - **Data Visualization & Applications:** Plotly, Matplotlib, Seaborn, GeoPandas, Folium, Power BI, Streamlit
 - **Development & Productivity:** Git, GitHub, Google Colab, Jupyter, VS Code, Advanced Excel (VBA)
