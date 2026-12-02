@@ -99,7 +99,7 @@ Time series analysis to understand long-term rental price trends and support hou
 - **Data Engineering & Integration:** BigQuery, dbt, PySpark, ETL/ELT, data pipelines, FastAPI, REST APIs
 - **Forecasting & Operations Research:** time series analysis, ARIMA, demand forecasting, walk-forward validation, linear and mixed-integer programming (PuLP), Monte Carlo simulation, dynamic what-if analysis
 - **Statistics & Business Analytics:** EDA, hypothesis testing, A/B testing, causal inference, Propensity Score Matching, Marketing Mix Modeling (MMM), incrementality analysis, RFM segmentation
-- **Data Visualization & Applications:** Plotly, Matplotlib, Seaborn, GeoPandas, Folium, Power BI, Streamlit
+- **Data Visualization & Applications:** Power BI, DAX, Microsoft Fabric, Streamlit, Plotly, Matplotlib, Seaborn, GeoPandas, Folium
 - **Development & Productivity:** Git, GitHub, Google Colab, Jupyter, VS Code, Advanced Excel (VBA)
 
 
