@@ -47,6 +47,16 @@ Three-stage Data Science project investigating railway delay patterns, predictiv
 
 [Stage 1: Analytics](https://github.com/Vanessa22400/Railway_Delay-Analysis_DB) | [Stage 2: Explainability](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability) | [Stage 3: Model Monitoring](https://github.com/Vanessa22400/Railway_Delay2_Prediction_Explainability/tree/main/model_monitoring)
 
+### Credit Card Fraud Detection | Machine Learning, Risk Analytics & Power BI
+
+Fraud analytics project combining predictive modeling, risk-based investigation prioritization, cost-sensitive evaluation and interactive Business Intelligence.
+
+- **Machine Learning:** compared Logistic Regression and Random Forest on a highly imbalanced dataset of **284K+ transactions**, achieving **ROC-AUC of 0.9524** and **Average Precision of 0.8515**.
+- **Risk Analytics & Investigation Optimization:** identified **84 of 98 fraud cases (85.7% recall)** within the top 100 alerts, covering **82.8% of fraudulent transaction value**.
+- **Cost-Sensitive Analysis & Power BI:** evaluated investigation capacity and hypothetical operational costs, with Random Forest achieving **380 vs. 460 simulated cost units**. Developed an interactive dashboard using **Power BI, Microsoft Fabric and DAX**.
+
+[View Project](https://github.com/Vanessa22400/Credit_Card_Fraud_Risk_Analytics) | [Analysis Notebook](https://github.com/Vanessa22400/Credit_Card_Fraud_Risk_Analytics/blob/main/notebooks/Fraud_Risk_Analytics.ipynb) | [Power BI Dashboard](https://github.com/Vanessa22400/Credit_Card_Fraud_Risk_Analytics/tree/main/bi)
+
 ### Insurance Claim Risk Analytics + Interactive Simulator
 Healthcare analytics project focused on high-cost claim prediction and risk-oriented decision support.
 - Smoking was associated with **$23,500 higher annual healthcare costs (~4x higher)**.
